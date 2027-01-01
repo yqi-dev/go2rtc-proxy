@@ -1,0 +1,12 @@
+{
+  "domain": "go2rtc_proxy",
+  "name": "go2rtc Same-Origin Proxy",
+  "codeowners": ["@yqi-dev"],
+  "config_flow": false,
+  "dependencies": ["http"],
+  "documentation": "https://github.com/yqi-dev/go2rtc-proxy",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0"
+}
